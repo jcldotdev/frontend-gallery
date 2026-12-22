@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vivero Brote · Plantas, macetas y talleres en Málaga</title>
+
+    <link rel="stylesheet" href="../assets/fonts/fonts.css">
+
+    <link rel="stylesheet" href="../assets/bootstrap/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <nav class="navbar md:navbar-expand" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand" href="#inicio">
+                    <span class="marca"><img src="../assets/iconos/flower1-2f6b4f.svg" alt=""> Vivero Brote</span>
+                </a>
+
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" tabindex="-1" id="menu" aria-labelledby="navbarNavMenuLabel">
+                    <div class="drawer-header">
+                        <p class="drawer-title" id="navbarNavMenuLabel">Menú</p>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Cerrar menú"></button>
+                    </div>
+                    <div class="drawer-body">
+                        <div class="nav navbar-nav ms-auto">
+                            <a class="nav-link" href="#plantas">Plantas</a>
+                            <a class="nav-link" href="#cuidados">Cuidados</a>
+                            <a class="nav-link" href="#talleres">Talleres</a>
+                            <a class="nav-link" href="#contacto">Visítanos</a>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="container">
+                <p class="etiqueta">Vivero urbano · Málaga</p>
+                <h1>Cultiva calma en tu casa</h1>
+                <p class="presentacion">Plantas de temporada, macetas hechas a mano y asesoramiento personal para que tu
+                    espacio respire desde el primer día.</p>
+                <div class="botones">
+                    <a class="boton principal" href="#plantas">Ver catálogo</a>
+                    <a class="boton contorno" href="#talleres">Reservar un taller</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion" id="cuidados">
+            <div class="container">
+                <h2 class="titulo-seccion">Tres reglas de oro</h2>
+                <p class="descripcion-seccion">Lo que necesita cualquier planta para crecer sana, según nuestro equipo
+                    de viveristas.</p>
+                <div class="row g-3">
+                    <div class="col-12 md:col-4">
+                        <article class="cuidado">
+                            <div class="icono">
+                                <img src="../assets/iconos/sun.svg" alt="">
+                            </div>
+                            <h3>Luz indirecta</h3>
+                            <p>La mayoría de plantas de interior prefiere una ventana luminosa sin sol directo a
+                                mediodía.</p>
+                        </article>
+                    </div>
+                    <div class="col-12 md:col-4">
+                        <article class="cuidado">
+                            <div class="icono">
+                                <img src="../assets/iconos/droplet.svg" alt="">
+                            </div>
+                            <h3>Riego con cabeza</h3>
+                            <p>Regar cuando la capa superior de tierra esté seca. El exceso de agua es el error más
+                                común.</p>
+                        </article>
+                    </div>
+                    <div class="col-12 md:col-4">
+                        <article class="cuidado">
+                            <div class="icono">
+                                <img src="../assets/iconos/flower2.svg" alt="">
+                            </div>
+                            <h3>Maceta con drenaje</h3>
+                            <p>Un agujero en la base evita que las raíces se pudran. Te regalamos el plato si compras
+                                con nosotros.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion seccion-clara" id="plantas">
+            <div class="container">
+                <h2 class="titulo-seccion">Plantas de temporada</h2>
+                <p class="descripcion-seccion">Ejemplares cultivados en nuestro invernadero de Málaga, listos para
+                    estrenar casa.</p>
+                <div class="row g-3">
+                    <div class="col-12 md:col-6">
+                        <article class="planta">
+                            <div class="planta-imagen">
+                                <img src="img/planta-1.webp" alt="Monstera en una maceta ocre">
+                            </div>
+                            <div class="planta-datos">
+                                <p class="tipo">Alta luz</p>
+                                <h3>Monstera</h3>
+                                <p class="precio">24 €</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 md:col-6">
+                        <article class="planta">
+                            <div class="planta-imagen">
+                                <img src="img/planta-2.webp" alt="Sansevieria en una maceta verde">
+                            </div>
+                            <div class="planta-datos">
+                                <p class="tipo">Riego espaciado</p>
+                                <h3>Sansevieria</h3>
+                                <p class="precio">18 €</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion" id="talleres">
+            <div class="container">
+                <h2 class="titulo-seccion">Próximos talleres</h2>
+                <p class="descripcion-seccion">Grupos reducidos de seis personas. Incluye materiales y una planta para
+                    llevar.</p>
+                <div class="agenda">
+                    <article class="taller">
+                        <div class="fecha">12 Mar</div>
+                        <div class="taller-texto">
+                            <h3>Macetas de cerámica en 2 horas</h3>
+                            <p>Modela y esmalta tu propia maceta con drenaje.</p>
+                        </div>
+                        <span class="plazas">4 plazas</span>
+                    </article>
+                    <article class="taller">
+                        <div class="fecha">19 Mar</div>
+                        <div class="taller-texto">
+                            <h3>Propagación de esquejes</h3>
+                            <p>Multiplica tus pothos y suculentas con agua y paciencia.</p>
+                        </div>
+                        <span class="plazas">2 plazas</span>
+                    </article>
+                    <article class="taller">
+                        <div class="fecha">26 Mar</div>
+                        <div class="taller-texto">
+                            <h3>Terrarios cerrados</h3>
+                            <p>Un pequeño ecosistema en cristal que se cuida solo durante meses.</p>
+                        </div>
+                        <span class="plazas">6 plazas</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 md:col-6">
+                    <div class="logo-pie"><span class="marca"><img src="../assets/iconos/flower1-2f6b4f.svg" alt=""> Vivero Brote</span></div>
+                    <ul class="contacto">
+                        <li><img src="../assets/iconos/geo-alt.svg" alt="">Málaga</li>
+                        <li><img src="../assets/iconos/telephone.svg" alt="">Atención en tienda</li>
+                        <li><img src="../assets/iconos/envelope.svg" alt="">hola@viverobrote.example</li>
+                    </ul>
+                </div>
+                <div class="col-12 md:col-6">
+                    <h3>Horario</h3>
+                    <ul class="horario">
+                        <li><span>Lunes a viernes</span> 10:00 – 20:00</li>
+                        <li><span>Sábados</span> 10:00 – 21:00</li>
+                        <li><span>Domingos</span> 11:00 – 15:00</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copyright">© 2026 Vivero Brote. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="../assets/menus-bootstrap.js"></script>
+</body>
+
+</html>

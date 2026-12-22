@@ -1,0 +1,23 @@
+# Dependencias y cachés locales
+node_modules/
+__pycache__/
+.cache/
+*.log
+
+# Datos locales del entorno
+.agents/
+.aws/
+.codex/
+.env
+.env.*
+!.env.example
+
+# Archivos del editor y del sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Salidas locales de pruebas
+playwright-report/
+test-results/

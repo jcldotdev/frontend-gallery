@@ -1,0 +1,14 @@
+{
+  "name": "frontend-gallery",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:biciclo && npm run build:zenit && npm run build:brote",
+    "build:biciclo": "tailwindcss -i biciclo/input.css -o biciclo/output.css --minify",
+    "build:zenit": "tailwindcss -i zenit/src/input.css -o zenit/src/output.css --minify",
+    "build:brote": "tailwindcss -i brote/input.css -o brote/assets/css/output.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}

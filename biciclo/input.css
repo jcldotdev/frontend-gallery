@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "./index.html";
+@source "./";
+
+@theme {
+    --font-dm-sans: "DM Sans", sans-serif;
+}
+
+.tarjeta-servicio {
+    @apply rounded-2xl border border-slate-200 p-4;
+}
+
+.icono-servicio {
+    @apply mb-3 size-10 rounded-xl bg-blue-50 p-2;
+}
+
+.campo-formulario {
+    @apply w-full rounded-lg border border-slate-200 p-2;
+}
+
+.campo-formulario:focus {
+    @apply outline-blue-700;
+}
+
+.titulo-seccion {
+    @apply text-3xl font-bold;
+}

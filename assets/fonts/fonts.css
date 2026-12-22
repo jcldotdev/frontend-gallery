@@ -1,0 +1,41 @@
+@font-face {
+    font-family: "Inter";
+    src: url("inter-wght.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Fraunces";
+    src: url("fraunces-wght.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Work Sans";
+    src: url("work-sans-wght.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "DM Sans";
+    src: url("dm-sans-wght.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("poppins-600.woff2") format("woff2");
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("poppins-700.woff2") format("woff2");
+    font-weight: 700;
+    font-display: swap;
+}

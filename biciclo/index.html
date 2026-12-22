@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biciclo</title>
+    <link rel="icon" href="../assets/iconos/bicycle-162852.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/fonts/fonts.css">
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="font-dm-sans text-slate-900">
+    <header class="sticky top-0 z-50 bg-slate-900">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+            <a href="#inicio"><span class="text-xl font-extrabold tracking-tight text-white">Bicicl<span class="text-yellow-300">o</span></span></a>
+            <input type="checkbox" id="menu-movil" class="peer sr-only md:hidden" aria-label="Menú móvil" aria-controls="navegacion" data-menu-checkbox>
+            <label for="menu-movil" class="cursor-pointer rounded-sm peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4 peer-focus-visible:outline-yellow-300 md:hidden">
+                <img src="../assets/iconos/list-ffffff.svg" alt="" class="size-7">
+            </label>
+            <nav id="navegacion" aria-label="Navegación principal" class="absolute top-full left-0 hidden w-full flex-col items-start
+                gap-4 bg-slate-900 px-6 py-5 text-white
+                peer-checked:flex
+                md:static md:flex md:w-auto md:flex-row md:items-center md:gap-6 md:p-0">
+                <a href="#servicios" class="hover:underline">Servicios</a>
+                <a href="#como-funciona" class="hover:underline">Cómo funciona</a>
+                <a href="#contacto" class="rounded-full bg-yellow-300 px-4 py-2 text-slate-900">Pide cita</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="inicio" class="scroll-mt-24">
+        <section>
+            <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-12 lg:grid-cols-2 lg:items-center">
+                <div>
+                    <p class="mb-4 inline-block rounded-full bg-blue-50 px-3 py-1 text-sm text-blue-700">Taller abierto de lunes a sábado</p>
+                    <h1 class="mb-4 text-4xl font-bold">Tu bici, a punto para la ciudad</h1>
+                    <p class="mb-6 text-slate-600">
+                        Reparamos, montamos y alquilamos bicicletas urbanas.
+                        Te decimos el precio antes de tocar nada.
+                    </p>
+                    <div class="flex flex-col gap-3 sm:flex-row">
+                        <a href="#contacto" class="rounded-xl bg-blue-700 px-5 py-3 text-center text-white hover:underline">Pide cita en el taller</a>
+                        <a href="#servicios" class="rounded-xl border border-blue-700 px-5 py-3 text-center text-blue-700 hover:underline">Ver servicios</a>
+                    </div>
+                </div>
+                <img src="assets/hero-bici.webp" alt="Bicicleta urbana" class="w-full max-w-lg justify-self-center rounded-3xl lg:justify-self-end">
+            </div>
+        </section>
+
+        <section id="servicios" class="scroll-mt-24">
+            <div class="mx-auto max-w-7xl px-6 py-12">
+                <h2 class="titulo-seccion">Lo que hacemos en el taller</h2>
+                <p class="mt-2 mb-6 text-slate-600">Desde un pinchazo hasta una bici montada a tu medida.</p>
+                <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+                    <article id="reparacion" class="tarjeta-servicio scroll-mt-24">
+                        <img src="../assets/iconos/wrench-1447e6.svg" alt="" class="icono-servicio">
+                        <h3 class="font-bold">Reparación rápida</h3>
+                        <p class="mt-2 text-slate-600">Pinchazos, frenos y cambios. La mayoría, en el mismo día.</p>
+                        <p class="mt-3 text-blue-700">Desde 8 €</p>
+                    </article>
+                    <article id="revision" class="tarjeta-servicio scroll-mt-24">
+                        <img src="../assets/iconos/clipboard-check-1447e6.svg" alt="" class="icono-servicio">
+                        <h3 class="font-bold">Revisión completa</h3>
+                        <p class="mt-2 text-slate-600">Veintidós puntos revisados, engrasados y ajustados.</p>
+                        <p class="mt-3 text-blue-700">Desde 19 €</p>
+                    </article>
+                    <article class="tarjeta-servicio scroll-mt-24">
+                        <img src="../assets/iconos/rulers-1447e6.svg" alt="" class="icono-servicio">
+                        <h3 class="font-bold">Bici a medida</h3>
+                        <p class="mt-2 text-slate-600">Eliges cuadro, manillar y sillín. Nosotros la montamos.</p>
+                        <p class="mt-3 text-blue-700">Desde 390 €</p>
+                    </article>
+                    <article class="tarjeta-servicio scroll-mt-24">
+                        <img src="../assets/iconos/lightning-charge-1447e6.svg" alt="" class="icono-servicio">
+                        <h3 class="font-bold">Bicis eléctricas</h3>
+                        <p class="mt-2 text-slate-600">Diagnóstico de batería y motor, y cambio de kits.</p>
+                        <p class="mt-3 text-blue-700">Desde 35 €</p>
+                    </article>
+                    <article class="tarjeta-servicio scroll-mt-24">
+                        <img src="../assets/iconos/bag-1447e6.svg" alt="" class="icono-servicio">
+                        <h3 class="font-bold">Accesorios y seguridad</h3>
+                        <p class="mt-2 text-slate-600">Candados, luces, cascos y alforjas con montaje gratis.</p>
+                        <p class="mt-3 text-blue-700">Desde 12 €</p>
+                    </article>
+                    <article id="alquiler" class="tarjeta-servicio scroll-mt-24">
+                        <img src="../assets/iconos/bicycle-1447e6.svg" alt="" class="icono-servicio">
+                        <h3 class="font-bold">Alquiler por días</h3>
+                        <p class="mt-2 text-slate-600">Bicis urbanas y plegables para turistas y visitas.</p>
+                        <p class="mt-3 text-blue-700">Desde 9 €/día</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="como-funciona" class="scroll-mt-24 bg-slate-900 text-white">
+            <div class="mx-auto max-w-7xl px-6 py-12">
+                <h2 class="mb-6 titulo-seccion">Así de fácil</h2>
+                <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+                    <article>
+                        <span class="inline-block rounded-full bg-yellow-300 px-4 py-2 font-bold text-slate-900">1</span>
+                        <h3 class="mt-3 font-bold">Pides cita</h3>
+                        <p class="mt-2">Rellena el formulario o llámanos. Te damos hueco en 24 horas.</p>
+                    </article>
+                    <article>
+                        <span class="inline-block rounded-full bg-yellow-300 px-4 py-2 font-bold text-slate-900">2</span>
+                        <h3 class="mt-3 font-bold">Te damos presupuesto</h3>
+                        <p class="mt-2">Revisamos la bici delante de ti y aprobamos el precio juntos.</p>
+                    </article>
+                    <article>
+                        <span class="inline-block rounded-full bg-yellow-300 px-4 py-2 font-bold text-slate-900">3</span>
+                        <h3 class="mt-3 font-bold">Recoges y pedaleas</h3>
+                        <p class="mt-2">Te avisamos por mensaje cuando esté lista. Garantía de 6 meses.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-12 lg:grid-cols-2 lg:items-center">
+                <img src="assets/taller.webp" alt="Herramientas de taller" class="w-full rounded-3xl">
+                <div>
+                    <h2 class="mb-4 titulo-seccion">Mecánicos que te explican qué falla</h2>
+                    <p class="text-slate-600">
+                        Cada reparación acaba con una nota sencilla: qué encontramos,
+                        qué cambiamos y cuándo toca la próxima revisión.
+                    </p>
+                    <ul class="mt-5 space-y-3">
+                        <li class="flex items-center space-x-2">
+                            <img src="../assets/iconos/check2-circle-1447e6.svg" alt="" class="size-5">
+                            <span>Presupuesto cerrado antes de empezar</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <img src="../assets/iconos/check2-circle-1447e6.svg" alt="" class="size-5">
+                            <span>Recambios originales y garantía de 6 meses</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <img src="../assets/iconos/check2-circle-1447e6.svg" alt="" class="size-5">
+                            <span>Bici de cortesía mientras esperas</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="mt-6 inline-block rounded-xl bg-blue-700 px-5 py-3 text-white hover:underline">Reserva tu revisión</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-blue-700 text-center text-white">
+            <div class="mx-auto max-w-7xl px-6 py-12">
+                <h2 class="titulo-seccion">Primera revisión con 10 % de descuento</h2>
+                <p class="mt-2 mb-5">Válido hasta fin de mes para clientes nuevos.</p>
+                <a href="#contacto" class="inline-block rounded-xl bg-yellow-300 px-5 py-3 text-slate-900 hover:underline">Quiero mi descuento</a>
+            </div>
+        </section>
+
+        <section id="contacto" class="scroll-mt-24">
+            <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-12 lg:grid-cols-2">
+                <div>
+                    <h2 class="titulo-seccion">Pide cita</h2>
+                    <p class="mt-3 mb-6 text-slate-600">Cuéntanos qué le pasa a tu bici y te respondemos en menos de 24 horas.</p>
+                    <div class="space-y-4">
+                        <p><strong>Dirección</strong>: Madrid</p>
+                        <p><strong>Horario</strong>: Lunes a sábado, de 9:30 a 19:30</p>
+                        <p><strong>Contacto</strong>: hola@biciclo.example</p>
+                    </div>
+                </div>
+                <form data-demo data-success="Solicitud simulada. Tus datos se han borrado del formulario."
+                    aria-describedby="ayuda-formulario" class="space-y-4 rounded-2xl border border-slate-200 p-4">
+                    <p id="ayuda-formulario" class="text-sm text-slate-600">Formulario de demostración. Los datos se quedan en esta página.</p>
+                    <div>
+                        <label for="nombre" class="block">Nombre</label>
+                        <input type="text" id="nombre" autocomplete="name" placeholder="Tu nombre" required
+                            class="campo-formulario">
+                    </div>
+                    <div>
+                        <label for="correo" class="block">Correo electrónico</label>
+                        <input type="email" id="correo" autocomplete="email" placeholder="tu@correo.com" required
+                            class="campo-formulario">
+                    </div>
+                    <div>
+                        <label for="servicio" class="block">Servicio</label>
+                        <select id="servicio" required class="campo-formulario">
+                            <option value="">Selecciona un servicio</option>
+                            <option>Reparación rápida</option>
+                            <option>Revisión completa</option>
+                            <option>Bici a medida</option>
+                            <option>Bicis eléctricas</option>
+                            <option>Accesorios y seguridad</option>
+                            <option>Alquiler por días</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="mensaje" class="block">Mensaje</label>
+                        <textarea id="mensaje" rows="4" placeholder="¿Qué le pasa a tu bici?" required
+                            class="campo-formulario"></textarea>
+                    </div>
+                    <div class="flex items-start space-x-2">
+                        <input type="checkbox" id="acepto" required class="mt-1">
+                        <label for="acepto">Entiendo que se trata de una demostración local.</label>
+                    </div>
+                    <button type="submit" disabled class="w-full rounded-xl bg-blue-700 p-3 text-white hover:underline">Simular solicitud</button>
+                    <p role="status" class="empty:hidden text-sm font-semibold text-blue-700"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-white">
+        <div class="mx-auto max-w-7xl px-6 py-10">
+            <div class="grid grid-cols-1 gap-6 lg:grid-cols-4">
+                <div>
+                    <span class="text-xl font-extrabold tracking-tight text-white">Bicicl<span class="text-yellow-300">o</span></span>
+                    <p class="mt-3">Taller y tienda de bicicletas urbanas en Madrid.</p>
+                </div>
+                <div>
+                    <h3 class="mb-3 font-bold">Servicios</h3>
+                    <div class="space-y-2">
+                        <a href="#reparacion" class="block hover:underline">Reparación</a>
+                        <a href="#revision" class="block hover:underline">Revisión</a>
+                        <a href="#alquiler" class="block hover:underline">Alquiler</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="mb-3 font-bold">Empresa</h3>
+                    <a href="#como-funciona" class="hover:underline">Cómo funciona</a>
+                </div>
+                <div>
+                    <h3 class="mb-3 font-bold">Redes sociales</h3>
+                    <p class="mb-2 text-sm text-slate-300">Perfiles de demostración</p>
+                    <div class="space-y-2">
+                        <span class="block">Instagram</span>
+                        <span class="block">YouTube</span>
+                        <span class="block">WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-8 border-t border-slate-200 pt-4 text-center text-sm">© 2026 Biciclo · Madrid</p>
+        </div>
+    </footer>
+    <script src="../assets/demo.js" defer></script>
+    <script src="../assets/menus-checkbox.js" defer></script>
+</body>
+
+</html>

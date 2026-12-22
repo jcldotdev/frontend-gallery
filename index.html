@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio de maquetación frontend. Siete proyectos con CSS nativo, Bootstrap y Tailwind CSS.">
+    <title>Frontend Gallery · Portfolio de maquetación</title>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/galeria.css">
+    <script defer src="assets/galeria.js"></script>
+</head>
+<body id="inicio">
+    <a class="salto" href="#proyectos">Saltar a los proyectos</a>
+    <header class="portada marco">
+        <h1>Frontend <em>Gallery</em></h1>
+        <p>Siete maquetaciones responsive, desde un catálogo de mobiliario hasta una app para cuidar plantas.</p>
+    </header>
+
+    <main class="marco">
+        <section id="proyectos" aria-labelledby="titulo-proyectos">
+            <div class="indice">
+                <h2 id="titulo-proyectos" tabindex="-1">Proyectos</h2>
+                <p id="recuento" role="status">7 proyectos</p>
+            </div>
+            <div id="filtros" class="filtros" role="group" aria-label="Filtrar por tecnología" hidden>
+                <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+                <button type="button" data-filtro="css" aria-pressed="false">CSS nativo</button>
+                <button type="button" data-filtro="bootstrap" aria-pressed="false">Bootstrap</button>
+                <button type="button" data-filtro="tailwind" aria-pressed="false">Tailwind CSS</button>
+            </div>
+
+            <div class="rejilla">
+                <article class="proyecto proyecto-destacado" data-tecnologia="tailwind">
+                    <a href="zenit/">
+                        <img src="assets/capturas/zenit-tarjeta.webp" width="960" height="600" alt="">
+                        <div class="ficha">
+                            <p class="tecnologia">Tailwind CSS</p>
+                            <h3>Zenit</h3>
+                            <p>Una agencia digital con navegación en modo claro y oscuro.</p>
+                            <span class="flecha" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="proyecto" data-tecnologia="css">
+                    <a href="horno-real/">
+                        <img src="assets/capturas/horno-real-tarjeta.webp" width="960" height="600" alt="">
+                        <div class="ficha">
+                            <p class="tecnologia">CSS nativo</p>
+                            <h3>Horno Real</h3>
+                            <p>Una campaña navideña para una pastelería artesanal.</p>
+                            <span class="flecha" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="proyecto" data-tecnologia="css">
+                    <a href="barlovento/">
+                        <img src="assets/capturas/barlovento-tarjeta.webp" width="960" height="600" alt="">
+                        <div class="ficha">
+                            <p class="tecnologia">CSS nativo</p>
+                            <h3>Barlovento</h3>
+                            <p>Un catálogo de mobiliario maquetado con CSS Grid.</p>
+                            <span class="flecha" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="proyecto" data-tecnologia="bootstrap">
+                    <a href="vivero-brote/">
+                        <img src="assets/capturas/vivero-brote-tarjeta.webp" width="960" height="600" loading="lazy" alt="">
+                        <div class="ficha">
+                            <p class="tecnologia">Bootstrap</p>
+                            <h3>Vivero Brote</h3>
+                            <p>Plantas de temporada, consejos de cuidado y talleres.</p>
+                            <span class="flecha" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="proyecto" data-tecnologia="bootstrap">
+                    <a href="nomada-coworking/">
+                        <img src="assets/capturas/nomada-coworking-tarjeta.webp" width="960" height="600" loading="lazy" alt="">
+                        <div class="ficha">
+                            <p class="tecnologia">Bootstrap</p>
+                            <h3>Nómada Coworking</h3>
+                            <p>Espacios de trabajo flexibles y planes de suscripción.</p>
+                            <span class="flecha" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="proyecto" data-tecnologia="tailwind">
+                    <a href="biciclo/">
+                        <img src="assets/capturas/biciclo-tarjeta.webp" width="960" height="600" loading="lazy" alt="">
+                        <div class="ficha">
+                            <p class="tecnologia">Tailwind CSS</p>
+                            <h3>Biciclo</h3>
+                            <p>Servicios y reserva de cita para un taller de bicicletas.</p>
+                            <span class="flecha" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                </article>
+                <article class="proyecto" data-tecnologia="tailwind">
+                    <a href="brote/">
+                        <img src="assets/capturas/brote-tarjeta.webp" width="960" height="600" loading="lazy" alt="">
+                        <div class="ficha">
+                            <p class="tecnologia">Tailwind CSS</p>
+                            <h3>Brote</h3>
+                            <p>Una app para el riego y el cuidado diario de tus plantas.</p>
+                            <span class="flecha" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="marco pie">
+        <p>Frontend Gallery</p>
+        <a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+    </footer>
+</body>
+</html>

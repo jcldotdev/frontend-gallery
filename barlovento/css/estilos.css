@@ -1,0 +1,363 @@
+/* Colores y estilos generales */
+:root {
+    --negro: #252320;
+    --gris: #625e57;
+    --linea: #dedad3;
+    --papel: #f8f6f2;
+    --blanco: #fff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--negro);
+    background: var(--blanco);
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Cabecera */
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    font-size: 13px;
+}
+
+/* Título del catálogo */
+.catalogo {
+    padding-top: 35px;
+}
+
+.titulo-catalogo {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.titulo-catalogo h1 {
+    margin: 0;
+    font: normal clamp(2.6rem, 7vw, 4.5rem) Georgia, serif;
+}
+
+.contador {
+    font-size: 12px;
+}
+
+/* Productos: cuatro columnas con CSS Grid */
+.rejilla-productos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 35px 20px;
+}
+
+.producto {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.producto-imagen {
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: var(--papel);
+}
+
+.producto-imagen img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.producto-datos {
+    padding-top: 12px;
+}
+
+.producto-cabecera {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.producto-cabecera h2,
+.precio {
+    margin: 0;
+    font-size: .875rem;
+    font-weight: normal;
+}
+
+.precio {
+    white-space: nowrap;
+}
+
+.producto-datos p {
+    margin: 4px 0 0;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+/* Productos destacados: ocupan dos columnas y dos filas */
+.producto-grande {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.producto-grande .producto-imagen {
+    flex: 1;
+    min-height: 0;
+    aspect-ratio: auto;
+}
+
+/* Tarjeta oscura */
+.tarjeta-personalizada {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    aspect-ratio: 1 / 1;
+    padding: 18px;
+    background: var(--negro);
+    color: var(--blanco);
+    overflow: hidden;
+}
+
+.aros {
+    position: absolute;
+    width: 68%;
+    aspect-ratio: 1 / 1;
+    left: 16%;
+    top: 12%;
+    border: 1px solid var(--gris);
+    border-radius: 50%;
+}
+
+.aros::before {
+    content: '';
+    position: absolute;
+    inset: 15%;
+    border: 1px solid var(--gris);
+    border-radius: 50%;
+}
+
+.tarjeta-personalizada p,
+.tarjeta-personalizada a {
+    position: relative;
+    font-size: 12px;
+}
+
+.tarjeta-personalizada p {
+    margin: 0 0 10px;
+}
+
+.tarjeta-personalizada a {
+    text-decoration: underline;
+}
+
+/* Sección de información */
+.sobre-nosotros {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    padding: 150px 0;
+}
+
+.sobre-nosotros h2 {
+    margin: 0;
+    font: normal 3.3rem/1.2 Georgia, serif;
+}
+
+.sobre-texto {
+    padding-top: 100px;
+}
+
+.sobre-texto p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--gris);
+}
+
+.sobre-texto a {
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+/* Pie de página */
+.pie {
+    padding: 70px 0 90px;
+    border-top: 1px solid var(--linea);
+}
+
+.columnas-pie {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) 2fr;
+    gap: 25px;
+}
+
+.columnas-pie h2 {
+    margin: 0 0 20px;
+    color: var(--gris);
+    font-size: 11px;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+.columnas-pie li {
+    margin-bottom: 11px;
+    font-size: 11px;
+}
+
+.suscripcion {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--linea);
+    font-size: 11px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .rejilla-productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .producto-grande {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .producto-grande .producto-imagen {
+        flex: none;
+        aspect-ratio: 16 / 9;
+    }
+
+    .sobre-nosotros {
+        gap: 30px;
+        padding: 100px 0;
+    }
+
+    .columnas-pie {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .newsletter {
+        grid-column: span 2;
+    }
+}
+
+/* Móvil */
+@media (max-width: 560px) {
+    .cabecera {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px 0;
+    }
+
+    .menu ul {
+        gap: 15px;
+    }
+
+    .titulo-catalogo h1 {
+        font-size: 2.8rem;
+    }
+
+    .rejilla-productos {
+        grid-template-columns: 1fr;
+    }
+
+    .producto-grande {
+        grid-column: auto;
+    }
+
+    .producto-grande .producto-imagen {
+        aspect-ratio: 1 / 1;
+    }
+
+    .sobre-nosotros {
+        grid-template-columns: 1fr;
+        padding: 80px 0;
+    }
+
+    .sobre-nosotros h2 {
+        font-size: 2.3rem;
+    }
+
+    .sobre-texto {
+        padding-top: 0;
+    }
+
+    .columnas-pie {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.suscripcion input,
+.suscripcion button {
+    border: 0;
+    color: inherit;
+    background: transparent;
+    font: inherit;
+}
+
+.suscripcion input { width: 100%; min-width: 0; }
+.suscripcion button { cursor: pointer; text-decoration: underline; }
+.newsletter p { margin: .6rem 0 0; color: var(--gris); font-size: .75rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+    .producto-imagen img { transition: transform .3s ease; }
+    .producto:hover img { transform: scale(1.025); }
+}
